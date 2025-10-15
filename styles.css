@@ -1,0 +1,45 @@
+/* styles.css */
+
+/* General Reset */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header Styling */
+header .navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* Hero Section */
+#home {
+  background: linear-gradient(to right, #007bff, #00a8ff);
+}
+
+/* Product Section */
+#products .card {
+  transition: transform 0.2s ease-in-out;
+}
+#products .card:hover {
+  transform: scale(1.05);
+}
+
+/* Footer Styling */
+footer {
+  background-color: #222;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  #home h1 {
+    font-size: 1.8rem;
+  }
+
+  #home p {
+    font-size: 1rem;
+  }
+
+  footer {
+    font-size: 0.9rem;
+  }
+}
